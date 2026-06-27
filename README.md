@@ -58,7 +58,8 @@ Nuttakun-for-Devpool/
 ├── style.css
 ├── script.js
 ├── README.md
-└── CODE_EXPLAIN.md
+├── CODE_EXPLAIN.md
+└── SUBMISSION_GUIDE.md
 ```
 
 ## How to Run
@@ -85,10 +86,14 @@ Nuttakun-for-Devpool/
 
 อ่านไฟล์ `CODE_EXPLAIN.md` เพื่อเตรียมอธิบายโค้ดตอนสัมภาษณ์ โดยมีสรุปหน้าที่ของแต่ละไฟล์, ฟังก์ชันสำคัญใน JavaScript, interaction ที่อยู่ในโปรเจกต์ และตัวอย่างคำถามที่อาจเจอ
 
+## Submission
+
+อ่านไฟล์ `SUBMISSION_GUIDE.md` สำหรับขั้นตอนสร้าง GitHub public repository, push โค้ด และเปิด GitHub Pages
+
 ## Suggested Next Steps
 
 1. ตรวจ UI จริงบน browser ทั้ง desktop และ mobile
 2. ปรับข้อมูล profile ให้เป็นข้อมูลจริงของผู้สมัคร
-3. ตรวจ requirement จากโจทย์ DevPool อีกครั้งเมื่อเข้าถึง Notion ได้
+3. สร้าง GitHub public repository แล้ว push โค้ด
 4. Deploy เป็น public URL สำหรับส่งงาน
 5. เตรียมคำอธิบายสั้น ๆ สำหรับนำเสนอ concept และ interaction
