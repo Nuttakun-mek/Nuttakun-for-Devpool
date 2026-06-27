@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuttakun-for-Devpool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow topbar-title">DevPool 2569 // Mini Build Challenge</p>
+    </div>
+    <div class="topbar-actions" aria-label="Display options">
+      <button id="themeButton" type="button">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="panel character-card" aria-labelledby="avatarTitle">
+      <div class="character-left">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Character Slot 01</p>
+            <h2 id="avatarTitle">Pixel Operator</h2>
+          </div>
+          <span id="levelBadge" class="badge">LV. 44</span>
+        </div>
+
+        <div class="avatar-stage">
+          <div id="airBubble" class="air-bubble">Loading air...</div>
+          <div class="portrait-card">
+            <div class="portrait-halo"></div>
+            <svg class="pixel-portrait" viewBox="0 0 240 280" role="img" aria-label="Custom pixel portrait avatar">
+              <path class="px-outline" d="M38 270 V238 H48 V222 H64 V208 H90 V194 H104 V178 H136 V194 H150 V208 H176 V222 H192 V238 H202 V270 Z"></path>
+              <path class="px-jacket" d="M48 270 V240 H58 V226 H74 V214 H96 V202 H108 V190 H132 V202 H144 V214 H166 V226 H182 V240 H192 V270 Z"></path>
+              <rect class="px-shirt-outline" x="94" y="190" width="52" height="80"></rect>
+              <rect class="px-shirt" x="102" y="198" width="36" height="72"></rect>
+              <path class="px-lapel-light" d="M58 226 H94 V202 H108 V222 H96 V270 H72 V244 H58 Z"></path>
+              <path class="px-lapel-dark" d="M182 226 H146 V202 H132 V222 H144 V270 H168 V244 H182 Z"></path>
+              <path class="px-collar left" d="M94 190 H116 V202 H108 V218 H90 V208 Z"></path>
+              <path class="px-collar right" d="M146 190 H124 V202 H132 V218 H150 V208 Z"></path>
+              <rect class="px-tie-knot" x="112" y="204" width="16" height="14"></rect>
+              <path class="px-tie" d="M110 218 H130 V250 H124 V270 H116 V270 H110 V250 Z"></path>
+              <rect class="px-tie-shine" x="122" y="226" width="4" height="24"></rect>
+              <rect class="px-pin-outline" x="164" y="232" width="18" height="18"></rect>
+              <rect class="px-pin" x="169" y="237" width="8" height="8"></rect>
+
+              <rect class="px-neck-outline" x="102" y="158" width="36" height="34"></rect>
+              <rect class="px-neck" x="108" y="158" width="24" height="34"></rect>
+
+              <rect class="px-ear-outline" x="62" y="88" width="24" height="34" rx="6"></rect>
+              <rect class="px-ear-outline" x="154" y="88" width="24" height="34" rx="6"></rect>
+              <rect class="px-ear" x="68" y="94" width="13" height="22"></rect>
+              <rect class="px-ear" x="159" y="94" width="13" height="22"></rect>
+
+              <rect class="px-face-outline" x="76" y="54" width="88" height="116" rx="18"></rect>
+              <rect class="px-face" x="82" y="60" width="76" height="102" rx="14"></rect>
+              <rect class="px-face-shadow" x="128" y="60" width="30" height="102" rx="12"></rect>
+              <rect class="px-cheek" x="94" y="127" width="20" height="7"></rect>
+
+              <path class="px-hair-outline" d="M66 66 H76 V45 H92 V35 H148 V45 H164 V76 H154 V92 H132 V72 H92 V92 H76 V82 H66 Z"></path>
+              <path class="px-hair" d="M72 66 H82 V51 H96 V41 H144 V51 H158 V72 H148 V86 H134 V66 H96 V86 H82 V76 H72 Z"></path>
+              <path class="px-hair-front" d="M90 54 H146 V68 H126 V78 H90 Z"></path>
+              <rect class="px-hair-shine" x="103" y="49" width="28" height="8"></rect>
+
+              <rect class="px-brow" x="92" y="91" width="22" height="5"></rect>
+              <rect class="px-brow" x="127" y="91" width="22" height="5"></rect>
+              <rect class="px-eye" x="100" y="103" width="7" height="10"></rect>
+              <rect class="px-eye" x="134" y="103" width="7" height="10"></rect>
+              <rect class="px-nose" x="119" y="108" width="5" height="22"></rect>
+              <rect class="px-nose-shadow" x="124" y="124" width="8" height="5"></rect>
+              <path class="px-mouth" d="M104 137 H136 V142 H130 V147 H110 V142 H104 Z"></path>
+
+              <g id="glasses" class="px-glasses">
+                <rect x="88" y="98" width="28" height="23"></rect>
+                <rect x="124" y="98" width="28" height="23"></rect>
+                <rect x="116" y="106" width="8" height="5"></rect>
+                <rect class="px-lens" x="94" y="104" width="14" height="11"></rect>
+                <rect class="px-lens" x="130" y="104" width="14" height="11"></rect>
+              </g>
+
+              <g id="headset" class="px-headset">
+                <path d="M62 101 V80 H72 V67 H88 V58 H152 V67 H168 V80 H178 V101 H164 V82 H154 V73 H86 V82 H76 V101 Z"></path>
+                <rect x="58" y="98" width="18" height="36"></rect>
+                <rect x="164" y="98" width="18" height="36"></rect>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="character-meta">
+          <strong id="characterClass">DevPool Candidate</strong>
+          <span id="buildLabel">Creative Web Builder</span>
+        </div>
+
+      </div>
+
+      <aside class="chart-panel" aria-labelledby="chartTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Status Matrix</p>
+            <h2 id="chartTitle">Potential Radar</h2>
+          </div>
+          <span id="averageSkill" class="badge">AVG 7.3</span>
+        </div>
+        <canvas id="skillChart" width="420" height="420" aria-label="Radar chart showing personal skill levels"></canvas>
+      </aside>
+
+      <div class="profile-strip" aria-labelledby="profileTitle">
+        <div class="profile-header">
+          <p class="eyebrow">Identity Log</p>
+          <h2 id="profileTitle">Profile Detail</h2>
+        </div>
+        <div class="profile-row">
+          <p class="field-label">Name</p>
+          <h3 id="displayName">Nuttakun</h3>
+        </div>
+        <div class="profile-row">
+          <p class="field-label">Department / Role</p>
+          <p id="displayDepartment">Digital learner at PEA</p>
+        </div>
+        <div class="profile-row wide">
+          <p class="field-label">Why DevPool</p>
+          <p id="displayReason">
+            I want to improve my web development skill and build useful digital tools for real users.
+          </p>
+        </div>
+      </div>
+
+      <div class="drawer-area">
+        <button id="controlToggle" class="drawer-toggle" type="button" aria-expanded="false" aria-controls="controlDrawer">
+          <span>Open Customize Deck</span>
+          <strong>+</strong>
+        </button>
+
+        <div id="controlDrawer" class="drawer" hidden>
+          <div class="drawer-grid">
+            <section class="drawer-section form-panel" aria-labelledby="formTitle">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">Controls</p>
+                  <h2 id="formTitle">Control Deck</h2>
+                </div>
+              </div>
+
+              <form id="profileForm">
+                <label class="form-field">
+                  Name
+                  <textarea id="nameInput" class="compact-textarea" rows="2">Nuttakun</textarea>
+                </label>
+
+                <label class="form-field">
+                  Department / Role
+                  <textarea id="departmentInput" class="compact-textarea" rows="2">Digital learner at PEA</textarea>
+                </label>
+
+                <label class="form-field field-wide">
+                  Why DevPool
+                  <textarea id="reasonInput" rows="4">I want to improve my web development skill and build useful digital tools for real users.</textarea>
+                </label>
+
+                <label class="form-field">
+                  Character Class
+                  <select id="classInput">
+                    <option>Novice</option>
+                    <option>Frontend Learner</option>
+                    <option>Automation Builder</option>
+                    <option>Problem Solver</option>
+                    <option selected>DevPool Candidate</option>
+                  </select>
+                </label>
+
+                <div class="color-grid field-wide" aria-label="Avatar colors">
+                  <label>
+                    Hair
+                    <input id="hairColorInput" type="color" value="#2f2a28">
+                  </label>
+                  <label>
+                    Jacket
+                    <input id="shirtColorInput" type="color" value="#2f80ed">
+                  </label>
+                  <label>
+                    Neon
+                    <input id="auraColorInput" type="color" value="#31c48d">
+                  </label>
+                  <label>
+                    Headset
+                    <input id="headsetColorInput" type="color" value="#111827">
+                  </label>
+                </div>
+
+                <div class="toggle-grid field-wide" aria-label="Avatar accessories">
+                  <label class="check-row">
+                    <input id="glassesInput" type="checkbox" checked>
+                    Glasses
+                  </label>
+
+                  <label class="check-row">
+                    <input id="headsetInput" type="checkbox">
+                    Headset
+                  </label>
+                </div>
+
+                <div class="deck-actions field-wide">
+                  <button id="randomButton" type="button">Random Build</button>
+                  <button id="resetButton" type="button">Reset</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="drawer-section skill-panel" aria-labelledby="skillTitle">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">Skill Sliders</p>
+                  <h2 id="skillTitle">Tune radar-chart skill stats</h2>
+                </div>
+              </div>
+              <div id="skillControls" class="skill-controls"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-note">
+    Frontend-only project: HTML, CSS, JavaScript, Canvas, Fetch API, localStorage
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
